@@ -1,0 +1,31 @@
+2026-06-03 19:19:38.774 [restartedMain] INFO  r.d.SprintBootApiPractiveSession10Application - Starting SprintBootApiPractiveSession10Application using Java 21.0.9 with PID 2756 (D:\RIKKEI\LOP HOC\JB-IOC-PTHB251229\3. Web services\Session 11\Log_Advanced\SprintBoot_API_Practive_Session10\build\classes\java\main started by bthai in D:\RIKKEI\LOP HOC\JB-IOC-PTHB251229\3. Web services\Session 11\Log_Advanced\SprintBoot_API_Practive_Session10)
+2026-06-03 19:19:38.777 [restartedMain] INFO  r.d.SprintBootApiPractiveSession10Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-03 19:19:41.289 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-03 19:19:41.651 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@12362a1a
+2026-06-03 19:19:41.653 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-03 19:19:44.018 [restartedMain] INFO  r.d.SprintBootApiPractiveSession10Application - Started SprintBootApiPractiveSession10Application in 5.948 seconds (process running for 7.156)
+2026-06-03 19:19:57.433 [http-nio-8080-exec-1] INFO  r.d.service.impl.CategoryServiceImpl - Lấy thông tin danh sách danh mục
+2026-06-03 19:21:38.286 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-06-03 19:21:38.290 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-06-03 19:21:42.856 [restartedMain] INFO  r.d.SprintBootApiPractiveSession10Application - Starting SprintBootApiPractiveSession10Application using Java 21.0.9 with PID 20796 (D:\RIKKEI\LOP HOC\JB-IOC-PTHB251229\3. Web services\Session 11\Log_Advanced\SprintBoot_API_Practive_Session10\build\classes\java\main started by bthai in D:\RIKKEI\LOP HOC\JB-IOC-PTHB251229\3. Web services\Session 11\Log_Advanced\SprintBoot_API_Practive_Session10)
+2026-06-03 19:21:42.860 [restartedMain] INFO  r.d.SprintBootApiPractiveSession10Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-03 19:21:45.499 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-03 19:21:45.682 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@2d7e623
+2026-06-03 19:21:45.683 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-03 19:21:48.028 [restartedMain] INFO  r.d.SprintBootApiPractiveSession10Application - Started SprintBootApiPractiveSession10Application in 5.977 seconds (process running for 7.556)
+2026-06-03 19:23:23.613 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-06-03 19:23:23.616 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-06-03 19:23:27.855 [restartedMain] INFO  r.d.SprintBootApiPractiveSession10Application - Starting SprintBootApiPractiveSession10Application using Java 21.0.9 with PID 13328 (D:\RIKKEI\LOP HOC\JB-IOC-PTHB251229\3. Web services\Session 11\Log_Advanced\SprintBoot_API_Practive_Session10\build\classes\java\main started by bthai in D:\RIKKEI\LOP HOC\JB-IOC-PTHB251229\3. Web services\Session 11\Log_Advanced\SprintBoot_API_Practive_Session10)
+2026-06-03 19:23:27.858 [restartedMain] INFO  r.d.SprintBootApiPractiveSession10Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-03 19:23:30.015 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-03 19:23:30.176 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@30336baf
+2026-06-03 19:23:30.178 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-03 19:23:32.202 [restartedMain] INFO  r.d.SprintBootApiPractiveSession10Application - Started SprintBootApiPractiveSession10Application in 4.863 seconds (process running for 5.798)
+2026-06-03 19:24:08.683 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-06-03 19:24:08.685 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-06-03 19:24:17.856 [restartedMain] INFO  r.d.SprintBootApiPractiveSession10Application - Starting SprintBootApiPractiveSession10Application using Java 21.0.9 with PID 1956 (D:\RIKKEI\LOP HOC\JB-IOC-PTHB251229\3. Web services\Session 11\Log_Advanced\SprintBoot_API_Practive_Session10\build\classes\java\main started by bthai in D:\RIKKEI\LOP HOC\JB-IOC-PTHB251229\3. Web services\Session 11\Log_Advanced\SprintBoot_API_Practive_Session10)
+2026-06-03 19:24:17.864 [restartedMain] INFO  r.d.SprintBootApiPractiveSession10Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-03 19:24:20.308 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-03 19:24:20.567 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@69931bd9
+2026-06-03 19:24:20.573 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-03 19:24:23.735 [restartedMain] INFO  r.d.SprintBootApiPractiveSession10Application - Started SprintBootApiPractiveSession10Application in 6.956 seconds (process running for 8.569)

@@ -1,0 +1,146 @@
+2026-06-03T19:06:25.257+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] printBootApiPractiveSession10Application : Starting SprintBootApiPractiveSession10Application using Java 21.0.9 with PID 11712 (D:\RIKKEI\LOP HOC\JB-IOC-PTHB251229\3. Web services\Session 11\Log_Basic\SprintBoot_API_Practive_Session10\build\classes\java\main started by bthai in D:\RIKKEI\LOP HOC\JB-IOC-PTHB251229\3. Web services\Session 11\Log_Basic\SprintBoot_API_Practive_Session10)
+2026-06-03T19:06:25.260+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] printBootApiPractiveSession10Application : No active profile set, falling back to 1 default profile: "default"
+2026-06-03T19:06:25.305+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-03T19:06:25.306+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-03T19:06:26.116+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-03T19:06:26.180+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 57 ms. Found 2 JPA repository interfaces.
+2026-06-03T19:06:26.673+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-03T19:06:26.686+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-03T19:06:26.687+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-03T19:06:26.738+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1432 ms
+2026-06-03T19:06:26.910+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-03T19:06:26.982+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-06-03T19:06:27.483+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-03T19:06:27.516+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-03T19:06:27.693+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7218f325
+2026-06-03T19:06:27.696+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-03T19:06:27.735+07:00  WARN 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-03T19:06:27.766+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/db_jb_251229_ss10]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.3
+	Default catalog/schema: db_jb_251229_ss10/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-03T19:06:28.855+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-03T19:06:28.944+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-03T19:06:29.024+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-06-03T19:06:29.371+07:00  WARN 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-03T19:06:29.775+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-03T19:06:29.781+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] printBootApiPractiveSession10Application : Started SprintBootApiPractiveSession10Application in 4.948 seconds (process running for 5.793)
+2026-06-03T19:06:29.785+07:00  WARN 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-06-03T19:06:29.785+07:00  WARN 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-06-03T19:06:39.105+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-03T19:06:39.106+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-03T19:06:39.108+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-06-03T19:06:39.174+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [http-nio-8080-exec-1] r.demo.service.impl.CategoryServiceImpl  : binhnt - get data - success
+2026-06-03T19:07:47.659+07:00 ERROR 11712 --- [SprintBoot_API_Practive_Session10] [http-nio-8080-exec-3] ra.demo.advice.APIControllerAdvice       : {name=Không được để trống tên danh mục, status=Không được để trống status}
+2026-06-03T19:07:47.677+07:00  WARN 11712 --- [SprintBoot_API_Practive_Session10] [http-nio-8080-exec-3] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<ra.demo.model.dto.response.ApiDataResponse<ra.demo.model.dto.response.CategoryResponse>> ra.demo.controller.CategoryController.insertCategory(ra.demo.model.dto.request.CategoryRequest) with 2 errors: [Field error in object 'categoryRequest' on field 'status': rejected value [null]; codes [NotNull.categoryRequest.status,NotNull.status,NotNull.ra.demo.common.StatusType,NotNull]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [categoryRequest.status,status]; arguments []; default message [status]]; default message [Không được để trống status]] [Field error in object 'categoryRequest' on field 'name': rejected value [null]; codes [NotBlank.categoryRequest.name,NotBlank.name,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [categoryRequest.name,name]; arguments []; default message [name]]; default message [Không được để trống tên danh mục]] ]
+2026-06-03T19:10:02.561+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 2 class path changes (0 additions, 2 deletions, 0 modifications)
+2026-06-03T19:10:02.566+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [Thread-1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-03T19:10:02.572+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-03T19:10:02.576+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [Thread-1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-03T19:10:02.580+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-03T19:10:02.583+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-06-03T19:10:02.743+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] printBootApiPractiveSession10Application : Starting SprintBootApiPractiveSession10Application using Java 21.0.9 with PID 11712 (D:\RIKKEI\LOP HOC\JB-IOC-PTHB251229\3. Web services\Session 11\Log_Basic\SprintBoot_API_Practive_Session10\build\classes\java\main started by bthai in D:\RIKKEI\LOP HOC\JB-IOC-PTHB251229\3. Web services\Session 11\Log_Basic\SprintBoot_API_Practive_Session10)
+2026-06-03T19:10:02.743+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] printBootApiPractiveSession10Application : No active profile set, falling back to 1 default profile: "default"
+2026-06-03T19:10:03.080+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-03T19:10:03.094+07:00  WARN 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanDefinitionStoreException: Failed to read candidate component class: file [D:\RIKKEI\LOP HOC\JB-IOC-PTHB251229\3. Web services\Session 11\Log_Basic\SprintBoot_API_Practive_Session10\build\classes\java\main\ra\demo\advice\APIControllerAdvice.class]
+2026-06-03T19:10:03.098+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-06-03T19:10:03.134+07:00 ERROR 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.BeanDefinitionStoreException: Failed to read candidate component class: file [D:\RIKKEI\LOP HOC\JB-IOC-PTHB251229\3. Web services\Session 11\Log_Basic\SprintBoot_API_Practive_Session10\build\classes\java\main\ra\demo\advice\APIControllerAdvice.class]
+	at org.springframework.context.annotation.ClassPathScanningCandidateComponentProvider.scanCandidateComponents(ClassPathScanningCandidateComponentProvider.java:504) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.context.annotation.ClassPathScanningCandidateComponentProvider.findCandidateComponents(ClassPathScanningCandidateComponentProvider.java:321) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.data.repository.config.RepositoryComponentProvider.findCandidateComponents(RepositoryComponentProvider.java:121) ~[spring-data-commons-4.0.5.jar:4.0.5]
+	at org.springframework.data.repository.config.RepositoryConfigurationSourceSupport.lambda$getCandidates$1(RepositoryConfigurationSourceSupport.java:76) ~[spring-data-commons-4.0.5.jar:4.0.5]
+	at java.base/java.util.stream.ReferencePipeline$7$1.accept(ReferencePipeline.java:273) ~[na:na]
+	at java.base/java.util.Spliterators$IteratorSpliterator.tryAdvance(Spliterators.java:1950) ~[na:na]
+	at java.base/java.util.stream.StreamSpliterators$WrappingSpliterator.lambda$initPartialTraversalState$0(StreamSpliterators.java:292) ~[na:na]
+	at java.base/java.util.stream.StreamSpliterators$AbstractWrappingSpliterator.fillBuffer(StreamSpliterators.java:206) ~[na:na]
+	at java.base/java.util.stream.StreamSpliterators$AbstractWrappingSpliterator.doAdvance(StreamSpliterators.java:161) ~[na:na]
+	at java.base/java.util.stream.StreamSpliterators$WrappingSpliterator.tryAdvance(StreamSpliterators.java:298) ~[na:na]
+	at java.base/java.util.Spliterators$1Adapter.hasNext(Spliterators.java:681) ~[na:na]
+	at org.springframework.data.repository.config.RepositoryConfigurationExtensionSupport.getRepositoryConfigurations(RepositoryConfigurationExtensionSupport.java:82) ~[spring-data-commons-4.0.5.jar:4.0.5]
+	at org.springframework.data.repository.config.RepositoryConfigurationDelegate.registerRepositoriesIn(RepositoryConfigurationDelegate.java:170) ~[spring-data-commons-4.0.5.jar:4.0.5]
+	at org.springframework.boot.autoconfigure.data.AbstractRepositoryConfigurationSourceSupport.registerBeanDefinitions(AbstractRepositoryConfigurationSourceSupport.java:67) ~[spring-boot-autoconfigure-4.0.6.jar:4.0.6]
+	at org.springframework.context.annotation.ConfigurationClassBeanDefinitionReader.lambda$loadBeanDefinitionsFromImportBeanDefinitionRegistrars$0(ConfigurationClassBeanDefinitionReader.java:422) ~[spring-context-7.0.7.jar:7.0.7]
+	at java.base/java.util.LinkedHashMap.forEach(LinkedHashMap.java:986) ~[na:na]
+	at org.springframework.context.annotation.ConfigurationClassBeanDefinitionReader.loadBeanDefinitionsFromImportBeanDefinitionRegistrars(ConfigurationClassBeanDefinitionReader.java:421) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.context.annotation.ConfigurationClassBeanDefinitionReader.loadBeanDefinitionsForConfigurationClass(ConfigurationClassBeanDefinitionReader.java:152) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.context.annotation.ConfigurationClassBeanDefinitionReader.loadBeanDefinitions(ConfigurationClassBeanDefinitionReader.java:124) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.processConfigBeanDefinitions(ConfigurationClassPostProcessor.java:464) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.context.annotation.ConfigurationClassPostProcessor.postProcessBeanDefinitionRegistry(ConfigurationClassPostProcessor.java:316) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanDefinitionRegistryPostProcessors(PostProcessorRegistrationDelegate.java:349) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.invokeBeanFactoryPostProcessors(PostProcessorRegistrationDelegate.java:118) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.context.support.AbstractApplicationContext.invokeBeanFactoryPostProcessors(AbstractApplicationContext.java:795) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:603) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143) ~[spring-boot-web-server-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:756) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:445) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1365) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-4.0.6.jar:4.0.6]
+	at ra.demo.SprintBootApiPractiveSession10Application.main(SprintBootApiPractiveSession10Application.java:10) ~[main/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:52) ~[spring-boot-devtools-4.0.6.jar:4.0.6]
+Caused by: java.lang.ArrayIndexOutOfBoundsException: Index 8 out of bounds for length 0
+	at org.springframework.asm.ClassReader.readUnsignedShort(ClassReader.java:3637) ~[spring-core-7.0.7.jar:7.0.7]
+	at org.springframework.asm.ClassReader.<init>(ClassReader.java:208) ~[spring-core-7.0.7.jar:7.0.7]
+	at org.springframework.asm.ClassReader.<init>(ClassReader.java:180) ~[spring-core-7.0.7.jar:7.0.7]
+	at org.springframework.asm.ClassReader.<init>(ClassReader.java:166) ~[spring-core-7.0.7.jar:7.0.7]
+	at org.springframework.asm.ClassReader.<init>(ClassReader.java:292) ~[spring-core-7.0.7.jar:7.0.7]
+	at org.springframework.core.type.classreading.SimpleMetadataReader.getClassReader(SimpleMetadataReader.java:56) ~[spring-core-7.0.7.jar:7.0.7]
+	at org.springframework.core.type.classreading.SimpleMetadataReader.<init>(SimpleMetadataReader.java:48) ~[spring-core-7.0.7.jar:7.0.7]
+	at org.springframework.core.type.classreading.SimpleMetadataReaderFactory.getMetadataReader(SimpleMetadataReaderFactory.java:62) ~[spring-core-7.0.7.jar:7.0.7]
+	at org.springframework.core.type.classreading.CachingMetadataReaderFactory.getMetadataReader(CachingMetadataReaderFactory.java:127) ~[spring-core-7.0.7.jar:7.0.7]
+	at org.springframework.context.annotation.ClassPathScanningCandidateComponentProvider.scanCandidateComponents(ClassPathScanningCandidateComponentProvider.java:464) ~[spring-context-7.0.7.jar:7.0.7]
+	... 34 common frames omitted
+
+2026-06-03T19:10:04.642+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] printBootApiPractiveSession10Application : Starting SprintBootApiPractiveSession10Application using Java 21.0.9 with PID 11712 (D:\RIKKEI\LOP HOC\JB-IOC-PTHB251229\3. Web services\Session 11\Log_Basic\SprintBoot_API_Practive_Session10\build\classes\java\main started by bthai in D:\RIKKEI\LOP HOC\JB-IOC-PTHB251229\3. Web services\Session 11\Log_Basic\SprintBoot_API_Practive_Session10)
+2026-06-03T19:10:04.642+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] printBootApiPractiveSession10Application : No active profile set, falling back to 1 default profile: "default"
+2026-06-03T19:10:04.889+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-03T19:10:04.903+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 12 ms. Found 2 JPA repository interfaces.
+2026-06-03T19:10:04.998+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-03T19:10:05.000+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-03T19:10:05.000+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-03T19:10:05.032+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 388 ms
+2026-06-03T19:10:05.074+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-03T19:10:05.120+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-03T19:10:05.121+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-06-03T19:10:05.278+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@5fc59bde
+2026-06-03T19:10:05.279+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-06-03T19:10:05.285+07:00  WARN 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-03T19:10:05.292+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/db_jb_251229_ss10]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.3
+	Default catalog/schema: db_jb_251229_ss10/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-03T19:10:05.349+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-03T19:10:05.389+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-03T19:10:05.495+07:00  WARN 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-03T19:10:05.638+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-03T19:10:05.641+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] printBootApiPractiveSession10Application : Started SprintBootApiPractiveSession10Application in 1.032 seconds (process running for 221.645)
+2026-06-03T19:10:05.642+07:00  WARN 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-06-03T19:10:05.642+07:00  WARN 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-06-03T19:10:05.644+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-03T19:10:49.726+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-03T19:10:49.736+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-03T19:10:49.740+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-03T19:10:49.742+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-06-03T19:10:49.750+07:00  INFO 11712 --- [SprintBoot_API_Practive_Session10] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.

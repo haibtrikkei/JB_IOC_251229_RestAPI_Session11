@@ -1,0 +1,1 @@
+2026-06-03 19:23:43.305 [http-nio-8080-exec-1] ERROR ra.demo.advice.APIControllerAdvice - {name=Không được để trống tên danh mục, status=Không được để trống status}

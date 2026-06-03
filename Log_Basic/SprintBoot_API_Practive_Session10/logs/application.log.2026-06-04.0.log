@@ -1,0 +1,42 @@
+2026-06-04T19:11:17.644+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] printBootApiPractiveSession10Application : Starting SprintBootApiPractiveSession10Application using Java 21.0.9 with PID 15908 (D:\RIKKEI\LOP HOC\JB-IOC-PTHB251229\3. Web services\Session 11\Log_Basic\SprintBoot_API_Practive_Session10\build\classes\java\main started by bthai in D:\RIKKEI\LOP HOC\JB-IOC-PTHB251229\3. Web services\Session 11\Log_Basic\SprintBoot_API_Practive_Session10)
+2026-06-04T19:11:17.652+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] printBootApiPractiveSession10Application : No active profile set, falling back to 1 default profile: "default"
+2026-06-04T19:11:17.735+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-04T19:11:17.736+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-04T19:11:19.043+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-04T19:11:19.130+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 73 ms. Found 2 JPA repository interfaces.
+2026-06-04T19:11:20.046+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-04T19:11:20.065+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-04T19:11:20.065+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-04T19:11:20.139+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2402 ms
+2026-06-04T19:11:20.404+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-04T19:11:20.479+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-06-04T19:11:21.171+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-04T19:11:21.239+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-04T19:11:21.538+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@3421410e
+2026-06-04T19:11:21.541+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-04T19:11:21.605+07:00  WARN 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-04T19:11:21.666+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/db_jb_251229_ss10]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.3
+	Default catalog/schema: db_jb_251229_ss10/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-04T19:11:23.381+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-04T19:11:23.497+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-04T19:11:23.611+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-06-04T19:11:24.173+07:00  WARN 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-04T19:11:24.733+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-04T19:11:24.740+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] printBootApiPractiveSession10Application : Started SprintBootApiPractiveSession10Application in 7.951 seconds (process running for 9.513)
+2026-06-04T19:11:24.743+07:00  WARN 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-06-04T19:11:24.743+07:00  WARN 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-06-04T19:11:29.605+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-04T19:11:29.606+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-04T19:11:29.611+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2026-06-04T19:11:30.075+07:00 ERROR 15908 --- [SprintBoot_API_Practive_Session10] [http-nio-8080-exec-2] ra.demo.advice.APIControllerAdvice       : {name=Không được để trống tên danh mục, status=Không được để trống status}
+2026-06-04T19:11:30.357+07:00  WARN 15908 --- [SprintBoot_API_Practive_Session10] [http-nio-8080-exec-2] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<ra.demo.model.dto.response.ApiDataResponse<ra.demo.model.dto.response.CategoryResponse>> ra.demo.controller.CategoryController.insertCategory(ra.demo.model.dto.request.CategoryRequest) with 2 errors: [Field error in object 'categoryRequest' on field 'name': rejected value [null]; codes [NotBlank.categoryRequest.name,NotBlank.name,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [categoryRequest.name,name]; arguments []; default message [name]]; default message [Không được để trống tên danh mục]] [Field error in object 'categoryRequest' on field 'status': rejected value [null]; codes [NotNull.categoryRequest.status,NotNull.status,NotNull.ra.demo.common.StatusType,NotNull]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [categoryRequest.status,status]; arguments []; default message [status]]; default message [Không được để trống status]] ]

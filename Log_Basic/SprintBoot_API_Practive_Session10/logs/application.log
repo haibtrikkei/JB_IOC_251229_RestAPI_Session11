@@ -1,0 +1,47 @@
+2026-06-05T19:11:58.468+07:00 ERROR 15908 --- [SprintBoot_API_Practive_Session10] [http-nio-8080-exec-4] ra.demo.advice.APIControllerAdvice       : {name=Không được để trống tên danh mục, status=Không được để trống status}
+2026-06-05T19:11:58.476+07:00  WARN 15908 --- [SprintBoot_API_Practive_Session10] [http-nio-8080-exec-4] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [0] in public org.springframework.http.ResponseEntity<ra.demo.model.dto.response.ApiDataResponse<ra.demo.model.dto.response.CategoryResponse>> ra.demo.controller.CategoryController.insertCategory(ra.demo.model.dto.request.CategoryRequest) with 2 errors: [Field error in object 'categoryRequest' on field 'status': rejected value [null]; codes [NotNull.categoryRequest.status,NotNull.status,NotNull.ra.demo.common.StatusType,NotNull]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [categoryRequest.status,status]; arguments []; default message [status]]; default message [Không được để trống status]] [Field error in object 'categoryRequest' on field 'name': rejected value [null]; codes [NotBlank.categoryRequest.name,NotBlank.name,NotBlank.java.lang.String,NotBlank]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [categoryRequest.name,name]; arguments []; default message [name]]; default message [Không được để trống tên danh mục]] ]
+2026-06-05T19:12:29.121+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-06-05T19:12:29.126+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [Thread-1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-05T19:12:29.134+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-05T19:12:29.139+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [Thread-1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-05T19:12:29.142+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-05T19:12:29.147+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-06-05T19:12:29.240+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] printBootApiPractiveSession10Application : Starting SprintBootApiPractiveSession10Application using Java 21.0.9 with PID 15908 (D:\RIKKEI\LOP HOC\JB-IOC-PTHB251229\3. Web services\Session 11\Log_Basic\SprintBoot_API_Practive_Session10\build\classes\java\main started by bthai in D:\RIKKEI\LOP HOC\JB-IOC-PTHB251229\3. Web services\Session 11\Log_Basic\SprintBoot_API_Practive_Session10)
+2026-06-05T19:12:29.241+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] printBootApiPractiveSession10Application : No active profile set, falling back to 1 default profile: "default"
+2026-06-05T19:12:29.583+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-05T19:12:29.598+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 13 ms. Found 2 JPA repository interfaces.
+2026-06-05T19:12:29.700+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-05T19:12:29.701+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-05T19:12:29.701+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-05T19:12:29.750+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 507 ms
+2026-06-05T19:12:29.798+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-05T19:12:29.869+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-05T19:12:29.870+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-06-05T19:12:29.989+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@1310d500
+2026-06-05T19:12:29.989+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-06-05T19:12:29.998+07:00  WARN 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-05T19:12:30.008+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/db_jb_251229_ss10]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.3
+	Default catalog/schema: db_jb_251229_ss10/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-05T19:12:30.116+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-05T19:12:30.230+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-05T19:12:30.480+07:00  WARN 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-05T19:12:30.707+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-05T19:12:30.711+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] printBootApiPractiveSession10Application : Started SprintBootApiPractiveSession10Application in 1.498 seconds (process running for 79.354)
+2026-06-05T19:12:30.712+07:00  WARN 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-06-05T19:12:30.712+07:00  WARN 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-06-05T19:12:30.713+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-05T19:12:37.831+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-05T19:12:37.845+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-05T19:12:37.849+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-05T19:12:37.851+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-06-05T19:12:37.854+07:00  INFO 15908 --- [SprintBoot_API_Practive_Session10] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
